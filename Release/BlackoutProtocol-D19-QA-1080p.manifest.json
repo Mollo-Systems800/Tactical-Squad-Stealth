@@ -1,0 +1,9 @@
+{
+  "archive": "C:\\Users\\LOQ\\Downloads\\Tactical Squad Stealth\\Release\\BlackoutProtocol-D19-QA-1080p.zip",
+  "sha256": "92f0e0927c928843b2860d5d2a280e06b91cb6a4463304e2efcc611879259f91",
+  "bytes": 46572126,
+  "files": 244,
+  "crcVerified": true,
+  "allFileHashesVerified": true,
+  "note": "QA only. Automated benchmark; not the Day18 public game distribution."
+}

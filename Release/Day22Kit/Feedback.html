@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackout Protocol · Feedback</title>
+<style>
+:root{color-scheme:dark;font:16px/1.5 system-ui,sans-serif;background:#09131d;color:#e5eef1}*{box-sizing:border-box}body{max-width:850px;margin:40px auto;padding:0 22px}h1{font-size:2rem;color:#83e0c9;margin-bottom:8px}p{color:#b6c9d1}form{background:#112330;padding:26px;border:1px solid #29434e;border-radius:12px}label{display:block;font-weight:600;margin-top:20px}input,select,textarea{width:100%;font:inherit;margin-top:7px;border:1px solid #527482;border-radius:5px;background:#0a1823;color:#f5f7f8;padding:10px}textarea{min-height:84px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:20px}button{font:inherit;font-weight:700;margin-top:26px;background:#83e0c9;color:#092027;border:0;border-radius:5px;padding:13px 22px;cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e8c77b;outline-offset:3px}small{color:#b6c9d1}#status{min-height:28px;color:#83e0c9}@media(max-width:600px){.row{grid-template-columns:1fr}body{margin:20px auto}form{padding:18px}}
+</style>
+<h1>Blackout Protocol</h1><p>Feedback de v0.1-MVP-rc3. Se guarda en un archivo local para compartir con quien coordina la prueba.</p>
+<form id="feedback"><div class="row">
+<label>Código anónimo <input name="participant" maxlength="24" pattern="[A-Za-z0-9_-]{1,24}" placeholder="P01" autocomplete="off" required></label>
+<label>Identificador del intento <input name="attempt" maxlength="32" pattern="[a-fA-F0-9]{32}" placeholder="Opcional · nombre del CSV sin extensión" autocomplete="off"></label></div>
+<div class="row"><label>Dificultad <select name="difficulty"><option>Normal</option><option>Hard</option></select></label>
+<label>Resultado <select name="outcome" required><option value="">Elige el resultado</option><option>Extracción</option><option>Derrota</option><option>Abandono</option><option>Bloqueo</option><option>Cierre inesperado</option></select></label></div>
+<div class="row"><label>Entrada principal <select name="route"><option value="">Sin dato</option><option value="1">E1 · Valla sudoeste</option><option value="2">E2 · Servicio este</option><option value="3">E3 · Portón sudeste</option><option value="multiple">Entradas divididas</option></select></label>
+<label>¿La detección fue justa? <select name="fairness"><option value="">Prefiero no valorar</option><option value="1">1 · Nada</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5 · Mucho</option></select></label></div>
+<label>Cuando te detectaron, ¿entendiste por qué? <textarea name="understood_detection" maxlength="2000"></textarea></label>
+<label>¿Qué órdenes te costó dar? <textarea name="difficult_order" maxlength="2000"></textarea></label>
+<label>¿Qué ruta elegiste y por qué? <textarea name="route_reason" maxlength="2000"></textarea></label>
+<label>¿Cuál fue el momento más tenso? <textarea name="tense_moment" maxlength="2000"></textarea></label>
+<label>¿Volverías a intentarlo con otro estilo? <textarea name="retry_style" maxlength="2000"></textarea></label>
+<label>¿Un fallo del juego impidió continuar? <select name="blocker" required><option value="">Selecciona una respuesta</option><option value="0">No</option><option value="1">Sí</option></select></label>
+<label>Incidencia y pasos para reproducirla <textarea name="notes" maxlength="4000" placeholder="Describe lo ocurrido, la zona y las órdenes usadas"></textarea></label>
+<small>Usa códigos anónimos. No hace falta incluir nombres, correos ni datos personales.</small><br>
+<button type="submit">Guardar feedback</button><p id="status" role="status" aria-live="polite"></p></form>
+<script>
+'use strict';
+document.getElementById('feedback').addEventListener('submit', event => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  if (!form.reportValidity()) return;
+  const values = Object.fromEntries(new FormData(form).entries());
+  const record = {schema:1,build:'v0.1-MVP-rc3',created_utc:new Date().toISOString(),...values,
+    fairness:values.fairness === '' ? null : Number(values.fairness),blocker:Number(values.blocker)};
+  const blob = new Blob([JSON.stringify(record,null,2)+'\n'],{type:'application/json;charset=utf-8'});
+  const url = URL.createObjectURL(blob), link = document.createElement('a');
+  link.href = url; link.download = 'Blackout-feedback-'+Date.now()+'.json'; document.body.append(link); link.click(); link.remove();
+  setTimeout(() => URL.revokeObjectURL(url),1000);
+  document.getElementById('status').textContent = 'Feedback guardado. Compártelo con quien coordina la prueba junto a los CSV del intento.';
+});
+</script></html>

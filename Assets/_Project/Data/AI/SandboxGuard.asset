@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0f476bba5c416d499b5a88347864ac8, type: 3}
+  m_Name: SandboxGuard
+  m_EditorClassIdentifier: Game.AI::BlackoutProtocol.AI.GuardProfile
+  <PatrolSpeed>k__BackingField: 1.5
+  <SuspicionSpeed>k__BackingField: 2
+  <SearchSpeed>k__BackingField: 2.5
+  <CombatSpeed>k__BackingField: 4
+  <TurnDuration>k__BackingField: 1.5
+  <InvestigationDuration>k__BackingField: 8
+  <SecondStimulusWindow>k__BackingField: 10
+  <CautiousDuration>k__BackingField: 30
+  <CautiousVision>k__BackingField: 1.1
+  <SearchVision>k__BackingField: 1.15
+  <CombatVision>k__BackingField: 1.15
+  <SearchHearing>k__BackingField: 1.2
+  <SearchPointCount>k__BackingField: 4
+  <SearchRadius>k__BackingField: 8
+  <SearchScanDuration>k__BackingField: 3
+  <SearchTimeout>k__BackingField: 25
+  <ContactLossDuration>k__BackingField: 8
+  <CombatStandOff>k__BackingField: 6

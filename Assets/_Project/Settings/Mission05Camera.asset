@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79a8fc6a1e1e90b4d8de5ff292794584, type: 3}
+  m_Name: Mission05Camera
+  m_EditorClassIdentifier: Game.Squad::BlackoutProtocol.Squad.CameraSystem.TacticalCameraProfile
+  BoundsMin: {x: -57, y: -43}
+  BoundsMax: {x: 57, y: 43}
+  InitialPivot: {x: -30.380001, y: 0.01999998, z: -23.099998}
+  InitialPitch: 58
+  InitialYaw: 0
+  InitialDistance: 38
+  MinDistance: 12
+  MaxDistance: 123.899994
+  PanSpeed: 19
+  FastMultiplier: 2
+  OrbitDegreesPerPixel: 0.18
+  ZoomPerScrollUnit: 0.0025
+  Smoothing: 12

@@ -1,0 +1,1 @@
+{"name":"Game.EditModeTests","references":["Game.Core","Game.Squad","Game.Stealth","Game.Combat","Game.Mission","Unity.InputSystem"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

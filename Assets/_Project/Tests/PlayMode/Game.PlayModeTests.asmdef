@@ -1,0 +1,1 @@
+{"name":"Game.PlayModeTests","references":["Game.Core","Game.Combat","Game.Squad","Game.Interaction","Game.Mission","Game.UI","Game.AI","Game.Stealth","Game.Presentation","Unity.ugui","Unity.TextMeshPro","Unity.InputSystem","Unity.Cinemachine"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

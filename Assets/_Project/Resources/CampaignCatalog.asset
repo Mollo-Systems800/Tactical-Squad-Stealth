@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4295190f360ed414286c3124832e27a9, type: 3}
+  m_Name: CampaignCatalog
+  m_EditorClassIdentifier: Game.Core::BlackoutProtocol.Core.CampaignCatalog
+  missions:
+  - {fileID: 11400000, guid: bc7982d5546005049b235d1114b16b1b, type: 2}
+  - {fileID: 11400000, guid: 9a5c3a4ccc3310847a150b1073d38289, type: 2}
+  - {fileID: 11400000, guid: 00bbba2d5d5345c4cb0958a9d1be2a95, type: 2}
+  - {fileID: 11400000, guid: bc2c3e9e10821714c893163df8d0fede, type: 2}
+  - {fileID: 11400000, guid: 4659894868e9527428dbfa8d413b795c, type: 2}
+  - {fileID: 11400000, guid: b509bfe90caabca41a63dd326ece36f9, type: 2}
+  - {fileID: 11400000, guid: e56c34ee23bf5ee4a8e0391c85d6ae2b, type: 2}
+  - {fileID: 11400000, guid: aa620ff814bb5d8459eaa2612a19925f, type: 2}
+  - {fileID: 11400000, guid: 22a7b458370962349807c95b940562ed, type: 2}
+  - {fileID: 11400000, guid: 46f56df00ae80aa41b764e54186c0146, type: 2}
+  titles:
+  - "Muelle fr\xEDo"
+  - Puerto de aduanas
+  - Almacenes del distrito
+  - Terminal ferroviaria
+  - "Prisi\xF3n del norte"
+  - Centro de comunicaciones
+  - "B\xFAnker de mando"
+  - Laboratorio Helix
+  - "Planta qu\xEDmica"
+  - Base Blackout
+  briefings:
+  - Infiltra el muelle original. Recupera el manifiesto en D y activa la baliza en
+    C. Extrae por F.
+  - "Cruza las filas de contenedores y las gr\xFAas de aduanas. Los pasos laterales
+    permiten rodear las c\xE1maras."
+  - "Usa los pasillos de estanter\xEDas para cortar visi\xF3n. El despacho del fondo
+    est\xE1 separado del patio de carga."
+  - "Los vagones obligan a alternar entre v\xEDas y andenes. Planea los cruces abiertos
+    antes de avanzar."
+  - Dos alas de celdas rodean el corredor de vigilancia. Evita quedar expuesto en
+    la espina central.
+  - "Las casetas de rel\xE9s forman sectores de vigilancia cruzada. Desactiva la
+    red antes de tomar el patio norte."
+  - "Los muros de explosi\xF3n fuerzan rodeos alternados. La puerta bloqueada abre
+    un atajo si recuperas la tarjeta."
+  - "Las c\xE1maras cubren el eje de laboratorios. Usa c\xE1maras laterales y mesas
+    como cobertura f\xEDsica."
+  - "Los tanques rompen visi\xF3n y el metal amplifica pasos. Dos barreras separan
+    los corredores de mantenimiento."
+  - Tres cinturones defensivos protegen el mando. Combina accesos, hackeo y ventanas
+    de patrulla para extraer.
+  plans:
+  - "Avanza entre contenedores y usa las gr\xFAas como referencia. Cruza el muelle
+    expuesto solo cuando la patrulla se aleje."
+  - "Rodea aduanas por los pasillos entre contenedores; reserva el cruce abierto
+    para el cambio de barrido de las c\xE1maras."
+  - "Sigue los pasillos de estanter\xEDas y cambia de fila detr\xE1s de la carga.
+    Evita atravesar el patio central a la vista."
+  - "Usa los vagones para cortar la l\xEDnea de visi\xF3n. Cruza las v\xEDas en diagonal
+    cuando las patrullas cubran el and\xE9n opuesto."
+  - "Flanquea por una de las alas de celdas y evita la espina central vigilada. Conserva
+    una ruta de retirada hacia el per\xEDmetro."
+  - "Avanza de caseta en caseta; las antenas se\xF1alan los rel\xE9s y la vigilancia
+    se solapa en el patio norte."
+  - "Alterna cobertura entre muros de explosi\xF3n. La tarjeta del sector permite
+    abrir el acceso bloqueado sin exponer al equipo."
+  - "Evita el eje observado por c\xE1maras y usa mesas y m\xF3dulos laterales para
+    acercarte al terminal."
+  - "Rodea los tanques para romper visi\xF3n. El suelo met\xE1lico propaga m\xE1s
+    ruido: despl\xE1zate despacio antes de cruzar cada barrera."
+  - "Divide el avance en tres cinturones: per\xEDmetro, ala de servicio y mando.
+    Desactiva la vigilancia antes del \xFAltimo cruce."
+  primaryObjectives:
+  - "P1 \xB7 Recuperar el manifiesto de carga.\nP2 \xB7 Activar la baliza de extracci\xF3n.\nEXTRACCI\xD3N
+    \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el registro aduanero.\nP2 \xB7 Activar la baliza de extracci\xF3n.\nEXTRACCI\xD3N
+    \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el manifiesto del almac\xE9n.\nP2 \xB7 Activar la baliza de
+    extracci\xF3n.\nEXTRACCI\xD3N \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar la hoja de carga ferroviaria.\nP2 \xB7 Activar la baliza de
+    extracci\xF3n.\nEXTRACCI\xD3N \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el registro de traslados.\nP2 \xB7 Activar la baliza de extracci\xF3n.\nEXTRACCI\xD3N
+    \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el plan de comunicaciones.\nP2 \xB7 Activar la baliza de extracci\xF3n.\nEXTRACCI\xD3N
+    \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar las \xF3rdenes del b\xFAnker.\nP2 \xB7 Activar la baliza de
+    extracci\xF3n.\nEXTRACCI\xD3N \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el expediente Helix.\nP2 \xB7 Activar la baliza de extracci\xF3n.\nEXTRACCI\xD3N
+    \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el informe de producci\xF3n.\nP2 \xB7 Activar la baliza de
+    extracci\xF3n.\nEXTRACCI\xD3N \xB7 Reunir al escuadr\xF3n en F."
+  - "P1 \xB7 Recuperar el protocolo Blackout.\nP2 \xB7 Activar la baliza de extracci\xF3n.\nEXTRACCI\xD3N
+    \xB7 Reunir al escuadr\xF3n en F."
+  alphaOrders:
+  - "BREACHER \xB7 Abre con brecha la puerta de seguridad que corta la ruta directa.
+    Avanza primero y cubre el cruce del muelle."
+  - "BREACHER \xB7 Abre con brecha el acceso de aduanas cuando el pasillo principal
+    est\xE9 vigilado; cubre a Bravo durante P1."
+  - "BREACHER \xB7 Abre el port\xF3n de seguridad si bloquea el cambio de pasillo.
+    Protege el avance entre las filas de carga."
+  - "BREACHER \xB7 Abre con brecha el acceso ferroviario cuando convenga al equipo.
+    Cubre el cruce de v\xEDas desde el and\xE9n."
+  - "BREACHER \xB7 Abre la puerta de seguridad del ala elegida y sostiene el cruce
+    de la espina central."
+  - "BREACHER \xB7 Fuerza el acceso de seguridad del sector de rel\xE9s y protege
+    el cruce del patio norte."
+  - "BREACHER \xB7 Abre con brecha el acceso bloqueado si el equipo no usa la tarjeta.
+    Protege a Charlie durante el hackeo."
+  - "BREACHER \xB7 Abre el acceso del laboratorio que interrumpa la ruta segura y
+    cubre el corredor durante la recuperaci\xF3n."
+  - "BREACHER \xB7 Fuerza la barrera de mantenimiento si impide el paso. Cubre al
+    equipo mientras cruza el suelo met\xE1lico."
+  - "BREACHER \xB7 Abre el acceso del cintur\xF3n defensivo que bloquee al escuadr\xF3n
+    y sostiene la entrada al mando."
+  bravoOrders:
+  - "INFILTRATOR \xB7 Neutraliza en silencio al centinela que vigila P1 y recupera
+    el manifiesto antes de que rote la patrulla."
+  - "INFILTRATOR \xB7 Rodea las gr\xFAas por el pasillo lateral, neutraliza al vigilante
+    de P1 sin alarma y recupera el registro."
+  - "INFILTRATOR \xB7 Separa al guardia de la fila de estanter\xEDas, neutral\xEDzalo
+    en silencio y recupera el manifiesto del despacho."
+  - "INFILTRATOR \xB7 Usa la cobertura de los vagones para neutralizar al guardia
+    de carga y recuperar la hoja ferroviaria."
+  - "INFILTRATOR \xB7 Entra por el ala con menor vigilancia, neutraliza al centinela
+    de registros y recupera P1."
+  - "INFILTRATOR \xB7 Se infiltra entre las casetas, neutraliza al guardia del archivo
+    y recupera el plan de comunicaciones."
+  - "INFILTRATOR \xB7 Rodea el muro de explosi\xF3n, neutraliza al guardia del archivo
+    y recupera las \xF3rdenes del b\xFAnker."
+  - "INFILTRATOR \xB7 Se acerca al archivo por los m\xF3dulos laterales, neutraliza
+    al centinela y recupera el expediente Helix."
+  - "INFILTRATOR \xB7 Se mueve agachado alrededor de los tanques, neutraliza al guardia
+    del archivo y recupera el informe."
+  - "INFILTRATOR \xB7 Usa los flancos entre cinturones, neutraliza al guardia del
+    archivo sin alarma y recupera el protocolo."
+  charlieOrders:
+  - "TECH \xB7 Desactiva las c\xE1maras desde el terminal y activa P2. Avisa al equipo
+    cuando el corredor quede libre."
+  - "TECH \xB7 Hackea la red de c\xE1maras de aduanas, confirma el corredor seguro
+    y activa la baliza P2."
+  - "TECH \xB7 Desactiva la red de vigilancia antes de abandonar el almac\xE9n y
+    activa la baliza P2."
+  - "TECH \xB7 Hackea las c\xE1maras antes del cruce final y activa P2 cuando Bravo
+    confirme la ruta despejada."
+  - "TECH \xB7 Desactiva la vigilancia central antes de cruzar la espina y activa
+    la baliza P2."
+  - "TECH \xB7 Hackea las c\xE1maras de los rel\xE9s, reduce la vigilancia del patio
+    y activa P2."
+  - "TECH \xB7 Desactiva la red del b\xFAnker desde el terminal y activa P2 tras
+    asegurar el segundo sector."
+  - "TECH \xB7 Apaga las c\xE1maras desde el terminal y activa P2 despu\xE9s de confirmar
+    la salida del laboratorio."
+  - "TECH \xB7 Desactiva las c\xE1maras de la planta y activa P2 cuando el escuadr\xF3n
+    haya superado la \xFAltima barrera."
+  - "TECH \xB7 Hackea la red de mando antes del \xFAltimo cintur\xF3n y activa P2
+    para habilitar la extracci\xF3n."

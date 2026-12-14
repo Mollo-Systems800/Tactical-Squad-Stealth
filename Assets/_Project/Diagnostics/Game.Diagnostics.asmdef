@@ -1,0 +1,7 @@
+{
+  "name": "Game.Diagnostics",
+  "rootNamespace": "BlackoutProtocol.Diagnostics",
+  "references": ["Game.Core", "Game.Squad", "Game.AI", "Game.Stealth", "Game.Combat", "Game.Mission", "Unity.Cinemachine"],
+  "defineConstraints": ["BLACKOUT_BENCHMARK"],
+  "autoReferenced": true
+}

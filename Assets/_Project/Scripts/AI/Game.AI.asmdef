@@ -1,0 +1,1 @@
+{"name":"Game.AI","rootNamespace":"BlackoutProtocol.AI","references":["Game.Core","Game.Stealth","Game.Combat"],"autoReferenced":true}

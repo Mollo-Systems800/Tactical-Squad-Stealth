@@ -1,0 +1,1 @@
+{"name":"Game.Presentation","rootNamespace":"BlackoutProtocol.Presentation","references":["Game.Core","Game.Squad","Unity.RenderPipelines.Universal.Runtime"],"autoReferenced":true}

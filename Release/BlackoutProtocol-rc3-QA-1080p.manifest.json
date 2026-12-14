@@ -1,0 +1,17 @@
+{
+  "label": "BlackoutProtocol-rc3-QA-1080p",
+  "archive": "C:\\Users\\LOQ\\Downloads\\Tactical Squad Stealth\\Release\\BlackoutProtocol-rc3-QA-1080p.zip",
+  "sha256": "0176dcc8393dec529431e81111fca0fc8277c823c992fec58f92edf068e3b4ce",
+  "bytes": 46574852,
+  "files": 245,
+  "crcVerified": true,
+  "allFileHashesVerified": true,
+  "referenceRelease": {
+    "label": "BlackoutProtocol-v0.1-MVP-rc3-Win64",
+    "archive": "BlackoutProtocol-v0.1-MVP-rc3-Win64.zip",
+    "sha256": "dafa26e0da3d1604eed007cdb21dbf755b6a189974afefc339e44c9c8aabe5a3",
+    "productVersion": "0.1.0",
+    "note": "Integrity-verified reference candidate. This instrumented QA build is distributed separately; this link does not certify source equivalence or external hardware."
+  },
+  "note": "QA only. Automated benchmark; distribute the public game candidate separately."
+}

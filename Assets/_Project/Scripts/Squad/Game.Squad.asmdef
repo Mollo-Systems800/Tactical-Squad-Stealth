@@ -1,0 +1,1 @@
+{"name":"Game.Squad","rootNamespace":"BlackoutProtocol.Squad","references":["Game.Core","Game.Combat","Unity.Cinemachine","Unity.InputSystem","Unity.ugui"],"autoReferenced":true}

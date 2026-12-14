@@ -1,0 +1,168 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Scenes/00_Bootstrap.unity
+    guid: b1451ff52299ecf438cb1dfc2eb9200e
+  - enabled: 1
+    path: Assets/_Project/Scenes/01_MainMenu.unity
+    guid: a87e0ab7fba812d42a67e9afe2186be8
+  - enabled: 1
+    path: Assets/_Project/Scenes/02_Sandbox_Dev.unity
+    guid: 4ae81918d3a46204394ba8249345dc63
+  - enabled: 1
+    path: Assets/_Project/Scenes/10_M01_Systems.unity
+    guid: 1a6adccf94eca7241babfa53388aced1
+  - enabled: 1
+    path: Assets/_Project/Scenes/11_M01_Geometry.unity
+    guid: e66a21aabeae3bf44b80fb13422e1989
+  - enabled: 1
+    path: Assets/_Project/Scenes/12_M01_Lighting.unity
+    guid: 681f07af699663445b4659cdf5ef90eb
+  - enabled: 1
+    path: Assets/_Project/Scenes/13_M01_Gameplay.unity
+    guid: 006cbf61aa7243b439d6da65825c8616
+  - enabled: 1
+    path: Assets/_Project/Scenes/14_M01_Audio.unity
+    guid: dd99f2e7e6a6c484e9319b33c1f96fea
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L02_Systems.unity
+    guid: a888bb02bcbf4b048bc6bce6149fe50e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L02_Geometry.unity
+    guid: 5a7a3adc74d130c4daa63bda51d5d6e4
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L02_Lighting.unity
+    guid: 592c3b4e1140c5a478666f3104f01d80
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L02_Gameplay.unity
+    guid: 7c09abb58e068ec4abc18a6f02d6c666
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L02_Audio.unity
+    guid: f4e9392b8f786c54a9a1939c7d5a8688
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L03_Systems.unity
+    guid: 61a03a80e803f0049b01f4abf9731ff9
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L03_Geometry.unity
+    guid: f9a3a52a5633eb242b1e3b33cab6fa5c
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L03_Lighting.unity
+    guid: 068b7157eaecdf244a6b0f449574941c
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L03_Gameplay.unity
+    guid: 3c11c4cc2b35885439e9b8e99a43602d
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L03_Audio.unity
+    guid: 64e8d604161471d4a8cc607f9f0cfd47
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L04_Systems.unity
+    guid: be31dcfce7d7efe4ca8aac2aea575d67
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L04_Geometry.unity
+    guid: 123c2f88e061cd34ca5ecd1a829f971e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L04_Lighting.unity
+    guid: d3530b54cac74bc4ea8eb771016dc91d
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L04_Gameplay.unity
+    guid: 19720c097b97db249a1fd91ea2593e77
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L04_Audio.unity
+    guid: 6af57004775cf0145848203bf9fb3b06
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L05_Systems.unity
+    guid: da912390fe9aeb447bafe93274633b02
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L05_Geometry.unity
+    guid: 335a3eb4f5030ff478f638db79822138
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L05_Lighting.unity
+    guid: a16bca070d67cc74aae3144316d55452
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L05_Gameplay.unity
+    guid: 632ab6e00fad56c44829a43fdd9c34dd
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L05_Audio.unity
+    guid: 3a2297f095f1b3e4691e7fe9add71c39
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L06_Systems.unity
+    guid: e537dd3d7df4f2040aa130d732031779
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L06_Geometry.unity
+    guid: ce2eb77a256ed5041b6a5b231c0f3480
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L06_Lighting.unity
+    guid: eb75d4dbe24253d48bf3bed2a77ab1b1
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L06_Gameplay.unity
+    guid: 7f19f97fa89b7204a92cbbe3084ed5bf
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L06_Audio.unity
+    guid: 2006be2bda3ffed409c565945ab33fdf
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L07_Systems.unity
+    guid: 70ae31763c1045644a9a5fedd61977cd
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L07_Geometry.unity
+    guid: 260a21eac38a83f45bcf862bdad911e0
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L07_Lighting.unity
+    guid: d4011cbda46bce34e9eee80459dbe1c1
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L07_Gameplay.unity
+    guid: 244030b3cb978b94db8ddda596008cbe
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L07_Audio.unity
+    guid: 850444d67a5ce78449a510bd1087306e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L08_Systems.unity
+    guid: bf55aca315ab50443a79049fffa90e7e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L08_Geometry.unity
+    guid: 04678526de1f6234da2e8ea90a94ef7e
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L08_Lighting.unity
+    guid: 0b6124befdc3dc64fa326755db86bec7
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L08_Gameplay.unity
+    guid: 09aee46ca2ac4d84bbc6a53b2888f29d
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L08_Audio.unity
+    guid: 8a877f08b2fad9448b3cdc73838e84c6
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L09_Systems.unity
+    guid: c3edc0fd712006447b5f4d545bed7cf3
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L09_Geometry.unity
+    guid: f705b10e56ae77141ad99decb53bdfcd
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L09_Lighting.unity
+    guid: 3e276af6406b9dc478e63ddd6d909e99
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L09_Gameplay.unity
+    guid: 11401f73ceb06584c8207c970f864041
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L09_Audio.unity
+    guid: df99c892c6dfcba4b8248ee3d1364f95
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L10_Systems.unity
+    guid: 35bcaf73a3eefa043ad21c607cc4c36b
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L10_Geometry.unity
+    guid: f2948e4230b65074a900a2ecc37f50ee
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L10_Lighting.unity
+    guid: ce4ee37b72ec47446bdf4640b8661c3a
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L10_Gameplay.unity
+    guid: 85edbebcdfb807b4fa508ec351ec3a29
+  - enabled: 1
+    path: Assets/_Project/Scenes/Campaign/L10_Audio.unity
+    guid: 901534f9d7e31d74493e0f9ff7339ec4
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
